@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/server/virtualenv/Scripts/python.exe",
+  "python.analysis.extraPaths": ["${workspaceFolder}/server"],
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.indexing": true
+}
