@@ -10,13 +10,17 @@ DATABASE_URL = URL.create(
     drivername="postgresql+asyncpg",
     username=settings.db_user_name,
     password=settings.db_password,
-    host="localhost",
-    port=5432,
-    database="ecommmerce",
+    host=settings.db_host,
+    port=settings.db_port,
+    database=settings.db_name,
 )
 
 # Create async engine
-engine = create_async_engine(DATABASE_URL, echo=True)
+engine = create_async_engine(
+    DATABASE_URL,
+    echo=True,
+    connect_args={"ssl": "require"} if settings.db_ssl else {},
+)
 
 # Create async session factory
 AsyncSessionLocal = async_sessionmaker(
