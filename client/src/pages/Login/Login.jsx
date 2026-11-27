@@ -96,7 +96,7 @@ export default function Login() {
               d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"
             />
           </svg>
-          <span className={styles.brandName}>AuraStore</span>
+          <span className={styles.brandName}>AuraStore cicd test</span>
         </div>
 
         <div className={styles.loginHeader}>
